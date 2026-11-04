@@ -13,19 +13,19 @@ SELECT
     name,
     SUSER_SNAME(owner_sid) AS proprietaire
 FROM sys.databases
-WHERE name = 'UDM';
+WHERE name = 'Nom du bases de donnée';
 
 SELECT
-    SUSER_SNAME(SUSER_SID('PC-WARREN-LWK\WINDOWS 11')) AS compte;
+    SUSER_SNAME(SUSER_SID('Nom du PC')) AS compte;
 
 USE master;
 GO
 
-ALTER AUTHORIZATION ON DATABASE::UDM TO sa;
+ALTER AUTHORIZATION ON DATABASE::NomDuDatabases TO sa;
 GO
 
 SELECT
     name,
     SUSER_SNAME(owner_sid) AS proprietaire
 FROM sys.databases
-WHERE name = 'UDM';
+WHERE name = 'Database';
